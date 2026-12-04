@@ -1,0 +1,260 @@
+
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+
+    <title>Loja de Roupa</title>
+</head>
+
+<body class="body">
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div>
+            <img
+                src="imgs/logo.png"
+                alt="Logo da empresa"
+                width="200"
+                height="150"
+            >
+
+            <h1 id="titulo-principal">Loja de roupa</h1>
+        </div>
+
+        <div>
+            <h2 class="p2">Camisetas feitas com muito carinho</h2>
+        </div>
+
+    </header>
+
+
+    <!-- ESTAMPAS -->
+    <main>
+
+        <div class="estampas">
+
+            <h1>Nossas Estampas</h1>
+
+            <!-- BUSCA -->
+            <div class="busca-container">
+
+                <label for="busca">Pesquisar estampa:</label>
+
+                <input
+                    type="text"
+                    id="busca"
+                    placeholder="Digite o nome de uma estampa..."
+                >
+
+            </div>
+
+
+            <!-- PRODUTOS -->
+            <div class="estampas-container">
+
+                <section class="estampa">
+
+                    <img
+                        src="imgs/club_penguin.png"
+                        width="200"
+                        height="200"
+                        alt="Camisa Club Penguin"
+                    >
+
+                    <h2>Club Penguin</h2>
+                    <p class="preco">13</p>
+
+                    <button class="btn-estampa" type="button">
+                        Selecionar estampa
+                    </button>
+
+                </section>
+
+
+                <section class="estampa">
+
+                    <img
+                        src="imgs/gato_ibuprofeno.jpg"
+                        width="200"
+                        height="200"
+                        alt="Camisa gato ibuprofeno"
+                    >
+
+                    <h2>Gato Ibuprofeno</h2>
+                    <p class="preco">14</p>
+
+                    <button class="btn-estampa" type="button">
+                        Selecionar estampa
+                    </button>
+
+                </section>
+
+
+                <section class="estampa">
+
+                    <img
+                        src="imgs/snoopy_vampiro.jpg"
+                        width="200"
+                        height="200"
+                        alt="Camisa Snoopy vampiro"
+                    >
+
+                    <h2>Snoopy Vampiro</h2>
+                    <p class="preco">13</p>
+
+                    <button class="btn-estampa" type="button">
+                        Selecionar estampa
+                    </button>
+
+                </section>
+
+            </div>
+
+
+            <p id="mensagem-busca" class="escondido">
+                Nenhuma estampa encontrada!
+            </p>
+
+        </div>
+
+
+        <!-- CARRINHO -->
+        <div id="carrinho" class="carrinho escondido">
+
+            <h2>Meu Carrinho</h2>
+
+            <ul id="lista-carrinho"></ul>
+
+            <p id="contador">Unidades: 0</p>
+            <button type="button" id="btn-comprar">
+                Comprar
+            </button>
+
+        </div>
+        <p id="mensagem-compra" class="escondido"></p>
+
+
+        <!-- SOBRE A EMPRESA -->
+        <div class="sobre-container">
+
+            <h2>Sobre a Empresa</h2>
+
+            <p>
+                Uma nova marca de roupas tentando se estabelecer no mercado.
+                Estampas Hype, muito massa!!!
+            </p>
+
+        </div>
+        
+        <!-- QUEM JÁ CONFIA EM NÓS -->
+        <section class="clientes-container">
+
+            <h2>Quem já confia em nós</h2>
+
+            <p id="mensagem-clientes">Buscando clientes...</p>
+
+            <div id="lista-clientes" class="lista-clientes"></div>
+
+        </section>
+
+        <!-- FORMULÁRIO -->
+        <div class="contato-container">
+
+            <h2>Formulário para contato</h2>
+
+            <form id="meu-formulario">
+
+                <label for="name">Nome completo:</label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Digite seu nome"
+                    required
+                >
+
+
+                <label for="email">Email:</label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Digite seu email"
+                    required
+                >
+
+
+                <label for="cep">CEP:</label>
+
+                <input
+                    type="text"
+                    id="cep"
+                    name="cep"
+                    placeholder="12345-678"
+                    maxlength="9"
+                    required
+                >
+
+
+                <button type="submit" id="btn-enviar">
+                    Enviar
+                </button>
+
+                <p id="mensagem-formulario" class="escondido"></p>
+
+            </form>
+
+        </div>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <ul>
+
+            <li>
+                <a href="mailto:rafaeldjouquin@gmail.com">
+                    email
+                </a>
+            </li>
+
+            <li>
+                <a
+                    href="https://www.w3schools.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    site
+                </a>
+            </li>
+
+            <li>
+                <a
+                    href="https://github.com/Djouquin"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    github
+                </a>
+            </li>
+
+        </ul>
+
+        <h1>© rafael djouquin weber</h1>
+
+    </footer>
+
+</body>
+</html>

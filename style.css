@@ -1,0 +1,478 @@
+
+/* CONFIGURAÇÃO GERAL */
+
+.body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+
+/* HEADER */
+
+.header {
+    display: flex;
+    background-color: antiquewhite;
+    align-items: center;
+    justify-content: space-between;
+    border: 4px solid black;
+    padding: 10px;
+    font-family: "Comic Sans MS", cursive, sans-serif;
+}
+
+.header div {
+    display: flex;
+    margin: 5px;
+    align-items: center;
+    gap: 15px;
+}
+
+.header h1 {
+    font-size: 32px;
+}
+
+.p2 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 20px;
+}
+
+
+/* ESTAMPAS */
+
+.estampas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px auto;
+}
+
+.estampas h1 {
+    background-color: yellow;
+    border: 4px solid black;
+    padding: 15px 30px;
+    box-shadow: 6px 6px 0 black;
+}
+
+.estampas-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.estampas-container section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background-color: antiquewhite;
+    border: 4px solid black;
+    padding: 15px;
+    box-shadow: 6px 6px 0 black;
+}
+
+.estampas-container img {
+    object-fit: cover;
+    border: 3px solid black;
+    transition: transform 0.3s;
+}
+
+.estampas-container img:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+.estampas-container h2 {
+    font-family: "Comic Sans MS", cursive;
+    font-size: 20px;
+}
+
+.estampas-container section h2:hover {
+    color: blue;
+    cursor: pointer;
+}
+
+
+/* PREÇO DOS PRODUTOS */
+
+.preco {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 0;
+}
+
+
+/* BOTÕES DAS ESTAMPAS */
+
+.btn-estampa {
+    background-color: yellow;
+    border: 3px solid black;
+    padding: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 3px 3px 0 black;
+}
+
+.btn-estampa:hover {
+    background-color: orange;
+    transform: translate(-2px, -2px);
+}
+
+
+/* ESTAMPA SELECIONADA */
+
+.selecionada {
+    background-color: #c6ffc6 !important;
+    border: 4px solid green !important;
+}
+
+
+/* BUSCA */
+
+.busca-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+    width: 80%;
+}
+
+.busca-container label {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.busca-container input {
+    padding: 12px;
+    border: 3px solid black;
+    font-size: 16px;
+}
+
+
+/* CARRINHO */
+
+.carrinho {
+    font-size: 18px;
+    font-weight: bold;
+    background-color: white;
+    border: 3px solid black;
+    padding: 20px;
+    margin: 30px auto;
+    width: 80%;
+    box-sizing: border-box;
+}
+
+#lista-carrinho {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+/* ITENS DO CARRINHO */
+
+.item-carrinho {
+    display: grid;
+
+    /* Nome | Quantidade | Preço | Total | Botões */
+    grid-template-columns: 2fr 0.7fr 1fr 1fr auto;
+
+    align-items: center;
+    gap: 15px;
+    padding: 15px 10px;
+    border-bottom: 2px solid #ddd;
+}
+
+.controles-carrinho {
+    display: flex;
+    gap: 8px;
+}
+
+.controles-carrinho button {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* CONTADOR */
+
+#contador {
+    font-size: 20px;
+    font-weight: bold;
+    padding: 15px 10px 5px;
+    margin-top: 15px;
+    margin-bottom: 0;
+    border-top: 3px solid black;
+    text-align: right;
+}
+
+
+/* SOBRE A EMPRESA */
+
+.sobre-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff5d6;
+    border: 4px solid black;
+    box-shadow: 8px 8px 0 black;
+    padding: 25px;
+    margin: 40px auto;
+    width: 80%;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.sobre-container h2 {
+    font-size: 30px;
+    text-decoration: underline;
+}
+
+.sobre-container p {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+
+/* FORMULÁRIO */
+
+.contato-container {
+    background-color: #d6f5ff;
+    border: 4px solid black;
+    box-shadow: 8px 8px 0 black;
+    padding: 25px;
+    margin: 40px auto;
+    width: 80%;
+    box-sizing: border-box;
+}
+
+.contato-container h2 {
+    text-align: center;
+    font-size: 28px;
+    text-decoration: underline;
+}
+
+.contato-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contato-container form label {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.contato-container form input {
+    border: 3px solid black;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.contato-container form button {
+    background-color: yellow;
+    border: 3px solid black;
+    padding: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 black;
+}
+
+.contato-container form button:hover:not(:disabled) {
+    background-color: orange;
+    transform: translate(-2px, -2px);
+}
+
+.contato-container form button:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+
+/* MENSAGENS */
+
+.escondido {
+    display: none !important;
+}
+
+#mensagem-formulario {
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+}
+
+.ativo {
+    color: green;
+}
+
+
+/* RODAPÉ */
+
+.body footer {
+    background-color: antiquewhite;
+    border: 4px solid black;
+    padding: 20px;
+    margin-top: 40px;
+    text-align: center;
+    box-shadow: 6px 6px 0 black;
+}
+
+.body footer ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.body footer a {
+    color: black;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.body footer a:hover {
+    color: red;
+}
+
+.body footer h1 {
+    text-align: center;
+    font-size: small;
+    text-decoration: underline;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .header {
+        flex-direction: column;
+    }
+
+    .header div {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-container,
+    .contato-container {
+        width: 100%;
+    }
+
+    .carrinho {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    .item-carrinho {
+        min-width: 520px;
+        gap: 10px;
+    }
+
+}
+
+
+/* ==========================================
+   QUEM JÁ CONFIA EM NÓS
+========================================== */
+
+.clientes-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff5d6;
+    border: 4px solid black;
+    box-shadow: 8px 8px 0 black;
+    padding: 25px;
+    margin: 40px auto;
+    width: 80%;
+    box-sizing: border-box;
+}
+
+.clientes-container h2 {
+    font-size: 28px;
+    text-decoration: underline;
+    text-align: center;
+}
+
+#mensagem-clientes {
+    font-weight: bold;
+    font-size: 18px;
+    text-align: center;
+}
+
+.lista-clientes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 100%;
+}
+
+.card-cliente {
+    background-color: white;
+    border: 3px solid black;
+    box-shadow: 4px 4px 0 black;
+    padding: 15px;
+    width: 180px;
+    text-align: center;
+}
+
+.card-cliente h3 {
+    font-size: 18px;
+}
+
+@media (max-width: 600px) {
+
+    .clientes-container {
+        width: 100%;
+    }
+
+    .card-cliente {
+        width: 100%;
+    }
+
+}
+
+/* BOTÃO COMPRAR */
+
+#btn-comprar {
+    background-color: #90ee90;
+    border: 3px solid black;
+    padding: 12px 25px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 4px 4px 0 black;
+    margin-top: 20px;
+}
+
+#btn-comprar:hover {
+    background-color: #32cd32;
+    transform: translate(-2px, -2px);
+}
+
+/* MENSAGEM DE COMPRA */
+
+#mensagem-compra {
+    background-color: #c6ffc6;
+    border: 3px solid green;
+    padding: 15px;
+    margin: 20px auto;
+    width: 80%;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
